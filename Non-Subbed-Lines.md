@@ -1,4 +1,4 @@
-Some lines are not subbed in Japanese, and some of them even are dubbed in Japanese.<br>
+Some lines are not subbed in Japanese, and some of them (e.g. "What in the hell!?" in Mako Reactor 1) even are dubbed in Japanese.<br>
 I listed them up.
 
 ```
