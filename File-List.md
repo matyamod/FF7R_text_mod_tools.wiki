@@ -1,4 +1,4 @@
-## Folder
+## Folder location
 All text data in the game is located in `End\Content\GameContents\Text\`.<br>
 And they are grouped by language (US:English, JP:Japanese, etc.).
 
