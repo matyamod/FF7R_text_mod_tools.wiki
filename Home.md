@@ -11,3 +11,4 @@ I'll post the tips on text modding here.
 | [File List](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/File-List) | File list of text data. |
 | [Non Subbed Lines](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/Non-Subbed-Lines) | The list of the lines are not subbed. |
 | [Text Decoration](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/Text-Decoration) | The list of the tags for text decoration. |
+| [Text Mod Tutorial](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/Text-Mod-Tutorial) | A tutorial for text modding |
