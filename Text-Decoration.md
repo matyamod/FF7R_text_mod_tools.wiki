@@ -1,0 +1,20 @@
+The text can be decorated by some tags.<br>
+The following tags are available.<br>
+(There may be the tags I don't know.)
+| tag | description |
+| --- | --- |
+| `<button=*>` | Displays button as a charactor (e.g. R1, cancel)|
+| `<color=*></color>` | Changes the font color (e.g. yellow, orange) <br> The colors are defined in `End\Config\DefaultEndMenu.ini` |
+| `<gt>` | Greater than (>) |
+| `<i></i>` | Italic |
+| `<icon=*>` | Displays an icon (e.g. disc, skill-book)|
+| `<aspace=*>` | ? |
+| `<count=*>` | ? |
+| `<n-objects=*>` | ? |
+| `<object=*>` | ? |
+| `<prop></prop>` | ? |
+| `<space=*>` | ? |
+
+e.g. `<button=cancel> <color=yellow>yellow</color> <gt> <i>italic</i> <icon=disc>.`<br>
+<img src="https://user-images.githubusercontent.com/69258547/147865101-bea6fea9-cafa-40e8-a128-558eaebd4778.jpg"
+width="400"/>
