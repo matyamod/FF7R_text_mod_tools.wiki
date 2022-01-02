@@ -9,7 +9,9 @@ I found the following tags are used.<br>
 | `<i></i>` | Italic |
 | `<icon=*>` | Displays an icon (e.g. disc, skill-book)|
 | `<aspace=*>` | ? |
+| `<articles>` | ? |
 | `<count=*>` | ? |
+| `<nbsp>` | no-break space? |
 | `<n-objects=*>` | ? |
 | `<object=*>` | ? |
 | `<prop></prop>` | ? |
