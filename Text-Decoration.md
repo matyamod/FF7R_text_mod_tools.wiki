@@ -1,6 +1,6 @@
 The text can be decorated by some tags.<br>
-The following tags are available.<br>
-(There may be the tags I don't know.)
+I found the following tags are used.<br>
+(There might be the tags I don't know.)
 | tag | description |
 | --- | --- |
 | `<button=*>` | Displays button as a charactor (e.g. R1, cancel)|
