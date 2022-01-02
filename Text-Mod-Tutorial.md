@@ -1,4 +1,4 @@
-In this tutorial, you replace "PRESS ANY BUTTON..." in the title screen to "Hello, World!".<br>
+In this tutorial, you replace "PRESS ANY BUTTON..." in the title screen with "Hello, World!".<br>
 <br>
 ![tutorial1](https://user-images.githubusercontent.com/69258547/147870676-673b62fe-bc39-4bbf-92ee-974cd6314951.png)<br>
 <br>
@@ -37,7 +37,7 @@ New `Resident_TxtRes.uasset` and `Resident_TxtRes.uexp` will be generated in `.\
 <br>
 
 ## 5. Pack a New Asset
-Pack a asset in `.\new_uexp\` and put .pak into the Paks folder.
+Pack the asset in `.\new_uexp\` and put .pak into the Paks folder.
 
 ## 6. Done!
 ![tutorial9](https://user-images.githubusercontent.com/69258547/147870697-cbadcca3-afcb-4803-93d5-348ec601362a.png)
