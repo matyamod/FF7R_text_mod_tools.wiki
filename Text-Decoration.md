@@ -3,7 +3,7 @@ I found the following tags are used.<br>
 (There might be the tags I don't know.)
 | tag | description |
 | --- | --- |
-| `<button=*>` | Displays button as a charactor (e.g. R1, cancel)|
+| `<button=*>` | Displays a button icon as a charactor (e.g. R1, cancel)|
 | `<color=*></color>` | Changes the font color (e.g. yellow, orange) <br> The colors are defined in `End\Config\DefaultEndMenu.ini` |
 | `<gt>` | Greater than (>) |
 | `<i></i>` | Italic |
