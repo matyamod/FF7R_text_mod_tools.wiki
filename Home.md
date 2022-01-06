@@ -2,7 +2,7 @@ Welcome to the FF7R_text_mod_tools wiki!<br>
 
 I'll post the tips on text modding here.
 
-### Manual
+### Manual of my tool
 - [GUI Manual](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/GUI-Manual): The Manual of GUI
 - [CUI Manual](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/CUI-Manual): THe Manual of CUI
 - [Text Mod Tutorial](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/Text-Mod-Tutorial): The tutorial for text modding
