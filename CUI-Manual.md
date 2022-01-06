@@ -1,11 +1,13 @@
 ## 0. Introduction
-There are 4 features in the tool.
+There are 4 features in my tool.
 - Exports text data
 - Imports text data
 - Makes dualsub mod
 - Resizes subtitle widget
 
-I'll explain the details of each feature.
+I will explain the details of each feature.<br>
+If you want to use the tool with GUI, refer to [the GUI manual](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/GUI-Manual)
+<br>
 
 ## 1. Export Text Data
 Exports text data from .uexp as .json or .txt.<br>
