@@ -40,14 +40,14 @@ I made [the Dualsub mod](https://www.nexusmods.com/finalfantasy7remake/mods/57) 
 1. Select another language you want to display.
 1. If you want to swap subtitles instead of merging them, check `swap` option.
 1. If you want to mod all text data in the game, check `all text` option.
-1. Click `Make Dualsub` button. A mod folder (like .\Dualsub_US_JP) will be generated.
+1. Click `Make Dualsub` button. A mod folder (like `.\Dualsub_US_JP`) will be generated.
 
 ## 4. Resize Subtitle Box
 Resizes subtitle widget.<br>
 ![gui_resize](https://user-images.githubusercontent.com/69258547/148525761-c85429c6-755f-4a07-95a0-eeafcfc572a4.png)
 
 ### Usage
-1. Specify where `Subtitle00.uexp` is. (e.g. D:\quickbms\pakchunk0_s22-WindowsNoEditor\Menu\Resident\Cinema\Subtitle00.uexp)
+1. Specify where `Subtitle00.uexp` is. (e.g. `D:\quickbms\pakchunk0_s22-WindowsNoEditor\Menu\Resident\Cinema\Subtitle00.uexp` )
 1. Input width and height of subtitle widget.
 1. If you click the preset buttons, the preset value will be inputted to `width` and `height`
 1. Click `Resize` button.  `new_Subtitle00.uexp` will be generated.
