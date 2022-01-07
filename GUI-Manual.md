@@ -17,7 +17,7 @@ Exports text data from .uexp as .json or .txt.<br>
 
 ### Usage
 1. Select a .uexp file (e.g. `D:\quickbms\pakchunk0_s24-WindowsNoEditor\End\Content\GameContents\Text\US\010-MAKO1_TxtRes.uexp` )
-1. Select export format (e.g. `.json` )
+1. Select the export format (e.g. `.json` )
 1. Click `Export` button and select the output folder.
 
 ## 2. Import Text Data
