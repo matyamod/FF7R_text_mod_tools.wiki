@@ -32,7 +32,7 @@ Imports text data from .json to .uexp.<br>
 ## 3. Make Dualsub Mod
 Merges (or swaps) subtitle data between 2 languages.<br>
 I made [the Dualsub mod](https://www.nexusmods.com/finalfantasy7remake/mods/57) by this feature.<br>
-![gui_dualsub](https://user-images.githubusercontent.com/69258547/148524918-3470c90c-d7ec-466a-86e9-d370f0454057.png)
+![gui_dualsub](https://user-images.githubusercontent.com/69258547/148530127-5bf5e77c-dfa7-43be-8e34-fb05ef6792fa.png)
 
 ### Usage
 1. Select a resource folder (where unpacked files are). (e.g. `D:\quickbms\pakchunk0_s24-WindowsNoEditor` )
