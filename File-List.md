@@ -33,13 +33,13 @@ And they are grouped by language (US:English, JP:Japanese, etc.).
 | 954-LVTS5_TxtRes | Empty data |
 | 955-LVTS6_TxtRes | Empty data |
 | 956-LVTS7_TxtRes | Empty data |
-| 954-LVTS5_TxtRes | Empty data |
 | 990-GBIKE_TxtRes | Empty data |
 | 991-LVTST_TxtRes | Test data? Funny dialogues |
 | 992-BTTST_TxtRes | Empty data |
 | 993-BTTS2_TxtRes | Empty data |
 | 994-BTTS3_TxtRes | Empty data |
 | 997-TOPBT_TxtRes | Empty data |
+| BattleTest_TxtRes | Empty data |
 | Debug_Battle_TxtRes | Empty data |
 | Resident_TxtRes | All other text data (item descriptions, tips, dialogues with Chadley, etc.) |
 | Test_TxtRes | Empty data |
