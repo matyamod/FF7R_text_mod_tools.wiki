@@ -39,7 +39,7 @@ New `Resident_TxtRes.uasset` and `Resident_TxtRes.uexp` will be generated in `.\
 
 ## 5. Pack a New Asset
 Make a mod folder (like `mymod\End\Content\GameContents\Text\(your display language)\`) and put the new asset into the mod folder.<br>
-Then pack it with an unpacking tool.<br>
+Then pack it with an packing tool.<br>
 <br>
 ## 6. Done!
 Put the new mod file ( `.pak` ) into the Paks folder and run the game!
