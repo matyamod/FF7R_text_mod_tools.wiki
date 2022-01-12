@@ -1,5 +1,6 @@
 ## 0. Introduction
-FF7R Text Mod Tools has GUI support now.<br>
+FF7R Text Mod Tools has GUI support now!<br>
+If you double-click `FF7R_text_mod_tools.exe`, the GUI window will be opened.<br>
 <br>
 There are 4 features in my tool.
 - Exports text data
@@ -52,7 +53,7 @@ Resizes subtitle widget.<br>
 1. If you click the preset buttons, the preset value will be inputted to `width` and `height`
 1. Click `Resize` button.  `new_Subtitle00.uexp` will be generated.
 
-### Sample
+### Example
 width=930, height=500<br>
 <img src="https://user-images.githubusercontent.com/69258547/147376970-76abaa35-dfaa-4b49-94ad-a7a3420c871e.png" alt="drawing" width="600"/>
 
