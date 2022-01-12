@@ -1,4 +1,4 @@
-In this tutorial, you replace "PRESS ANY BUTTON..." in the title screen with "Hello, World!".<br>
+In this tutorial, you will replace "PRESS ANY BUTTON..." in the title screen with "Hello, World!".<br>
 <br>
 ![tutorial0](https://user-images.githubusercontent.com/69258547/147870676-673b62fe-bc39-4bbf-92ee-974cd6314951.png)<br>
 <br>
@@ -17,13 +17,14 @@ In this tutorial, you will replace `Resident_TxtRes.uasset` and `Resident_TxtRes
 <br>
 
 ## 2. Convert .uexp to .json
-Drug and Drop `Resident_TxtRes.uexp` into `uexp_to_json.bat`.<br>
-`.\json\Resident_TxtRes.json` will be generated.<br>
+Drug and Drop `Resident_TxtRes.uexp` onto `uexp_to_json.bat`.<br>
+`./json/Resident_TxtRes.json` will be generated.<br>
 <br>
 ![tutorial2](https://user-images.githubusercontent.com/69258547/148520054-6b4e31db-7d72-4e8e-87ae-7f5a9fdf1b65.png)<br>
 <br>
+
 ## 3. Edit .json
-Open `.\json\Resident_TxtRes.json` and replace `PRESS ANY BUTTON TO CONTINUE` with `Hello, World!`.<br>
+Open `./json/Resident_TxtRes.json` and replace `PRESS ANY BUTTON TO CONTINUE` with `Hello, World!`.<br>
 
 <br>
 
@@ -31,14 +32,18 @@ Open `.\json\Resident_TxtRes.json` and replace `PRESS ANY BUTTON TO CONTINUE` wi
 <br>
 
 ## 4. Convert .json to .uexp
-Drug and Drop `Resident_TxtRes.uexp` (not `.json` !) into `json_to_uexp.bat`.<br>
-New `Resident_TxtRes.uasset` and `Resident_TxtRes.uexp` will be generated in `.\new_uexp\`.<br>
+Drug and Drop `Resident_TxtRes.uexp` (not `.json` !) onto `json_to_uexp.bat`.<br>
+New `Resident_TxtRes.uasset` and `Resident_TxtRes.uexp` will be generated in `./new_uexp/`.<br>
 
 ![tutorial4](https://user-images.githubusercontent.com/69258547/148520134-059518eb-dac5-460b-be9a-ae6a64ba8d34.png)<br>
-<br>
+
+#### Notes
+* If you got `FileNotFoundError`, you should check the file name and path. `Resident_TxtRes.json` should be in `./json` and `Resident_TxtRes.uasset` should be in the same directory as `Resident_TxtRes.uexp`.
+* If you got `Number of objects does not match.`, you may deleted some text objects.
+* If you got `The structure is not the same.`, you may changed some text IDs.
 
 ## 5. Pack a New Asset
-Make a mod folder (like `mymod\End\Content\GameContents\Text\(your display language)\`) and put the new asset into the mod folder.<br>
+Make a mod folder (like `mymod/End/Content/GameContents/Text/(your display language)/`) and put the new asset into the mod folder.<br>
 Then pack it with a packing tool.<br>
 <br>
 ## 6. Done!
