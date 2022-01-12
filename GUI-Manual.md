@@ -8,7 +8,7 @@ There are 4 features in my tool.
 - Resizes subtitle widget
 
 I will explain the details of each feature.<br>
-If you want to use the tool with CUI, refer to [the CUI manual](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/CUI-Manual)
+If you want to use the tool with CLI, refer to [the CLI manual](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/CLI-Manual)
 <br>
 
 ## 1. Export Text Data
