@@ -5,9 +5,10 @@ In this tutorial, you will replace "PRESS ANY BUTTON..." in the title screen wit
 ## 0. Tools
 You will need the following tools
 - FF7R text mod tools (download from [here](https://github.com/matyalatte/FF7R_text_mod_tools/releases))
-- Unpacking tool (e.g. QuickBMS)
-- Packing tool (e.g. UnrealPak)
+- Unpacking tool (e.g. [QuickBMS](http://aluigi.altervista.org/quickbms.htm) and [script](https://discord.com/channels/919508629646897234/919508630645137491/930559586048561153))
+- Packing tool (e.g. [UnrealPak](https://discord.com/channels/919508629646897234/919508630645137491/923642487019561041))
 - Text editor (Whatever you want to use)
+
 
 ## 1. Unpack Resources
 Unpack `pakchunk0_s24-WindowsNoEditor.pak` and open `End\Content\GameContents\Text\(your display language)\`.<br>
@@ -38,7 +39,7 @@ New `Resident_TxtRes.uasset` and `Resident_TxtRes.uexp` will be generated in `./
 ![tutorial4](https://user-images.githubusercontent.com/69258547/148520134-059518eb-dac5-460b-be9a-ae6a64ba8d34.png)<br>
 
 #### Notes
-* If you got `FileNotFoundError`, you should check the file name and path. `Resident_TxtRes.json` should be in `./json` and `Resident_TxtRes.uasset` should be in the same directory as `Resident_TxtRes.uexp`.
+* If you got `FileNotFoundError`, you should check the file name and path. `Resident_TxtRes.json` should be in `./json`, and `Resident_TxtRes.uasset` should be in the same directory as `Resident_TxtRes.uexp`.
 * If you got `Number of objects does not match.`, you may deleted some text objects.
 * If you got `The structure is not the same.`, you may changed some text IDs.
 
