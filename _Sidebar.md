@@ -1,7 +1,7 @@
 * [[Home]]
 * Manual
   * [[GUI Manual]]
-  * [[CUI Manual]]
+  * [[CLI Manual]]
   * [[Text Mod Tutorial]]
 * Tips
   * [[File List]]
