@@ -40,8 +40,8 @@ New `Resident_TxtRes.uasset` and `Resident_TxtRes.uexp` will be generated in `./
 
 #### Notes
 * If you got `FileNotFoundError`, you should check the file name and path. `Resident_TxtRes.json` should be in `./json`, and `Resident_TxtRes.uasset` should be in the same directory as `Resident_TxtRes.uexp`.
+* If you got `file extension error`, you may dropped `.json` or `.uasset`. (You should drop `.uexp`.)
 * If you got `Number of objects does not match.`, you may deleted some text objects.
-* If you got `The structure is not the same.`, you may changed some text IDs.
 
 ## 5. Pack a New Asset
 Make a mod folder (like `mymod/End/Content/GameContents/Text/(your display language)/`) and put the new asset into the mod folder.<br>
