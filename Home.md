@@ -4,7 +4,7 @@ I'll post the tips on text modding here.
 
 ### Manual of My Tool
 - [GUI Manual](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/GUI-Manual): The Manual of GUI
-- [CUI Manual](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/CUI-Manual): THe Manual of CUI
+- [CLI Manual](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/CLI-Manual): THe Manual of CLI
 - [Text Mod Tutorial](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/Text-Mod-Tutorial): The tutorial for text modding
 
 ### Tips
