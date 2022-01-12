@@ -45,7 +45,6 @@ New `Resident_TxtRes.uasset` and `Resident_TxtRes.uexp` will be generated in `./
 
 * If you got `FileNotFoundError`, you should check the file name and path. `Resident_TxtRes.json` should be in `./json`, and `Resident_TxtRes.uasset` should be in the same directory as `Resident_TxtRes.uexp`.
 * If you got `file extension error`, you may dropped `.json` or `.uasset`. (You should drop `.uexp`.)
-* If you got `Number of objects does not match.`, you may deleted some text objects.
 <br>
 
 You can also use GUI to import text data from `.json`.<br>
