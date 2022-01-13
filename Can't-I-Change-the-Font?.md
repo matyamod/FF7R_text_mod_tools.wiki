@@ -5,4 +5,8 @@ There are `.ttf` files in `Engine\Content\Slate\Fonts`, but I couldn't change th
 I think this is because FF7R is using a paid font ([Skip Std M](https://fontplus.jp/font-list/skipstd-m)?) and packed them into assets to prevent theft of the paid content.<br>
 <br>
 It might be `Engine\Content\EngineFonts\RobotoDistanceFieldJP.uexp` contains the font data because the file size is about 20MB,
-but I don't know anything more about it.
+but I don't know anything more about it.<br>
+<br>
+(edit)<br>
+Someone seems found the way to mod the font.<br>
+https://www.youtube.com/watch?v=XXb_jxo9G_E
