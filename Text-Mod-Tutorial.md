@@ -19,7 +19,7 @@ In this tutorial, you will replace `Resident_TxtRes.uasset` and `Resident_TxtRes
 ![tutorial1](https://user-images.githubusercontent.com/69258547/148519993-9593f54e-32ff-4c4b-ab6f-dd277ae33297.png)<br>
 <br>
 
-## 2. Convert .uexp to .json
+## 2. Export as .json
 Drug and Drop `Resident_TxtRes.uexp` onto `uexp_to_json.bat`.<br>
 `./json/Resident_TxtRes.json` will be generated.<br>
 <br>
@@ -39,7 +39,7 @@ Open `./json/Resident_TxtRes.json` and replace `PRESS ANY BUTTON TO CONTINUE` wi
 ![tutorial3](https://user-images.githubusercontent.com/69258547/148520086-baac8883-8d40-456e-adf3-5bd361bd08d9.png)<br>
 <br>
 
-## 4. Convert .json to .uexp
+## 4. Import to .uexp
 Drug and Drop `Resident_TxtRes.uexp` (not `.json` !) onto `json_to_uexp.bat`.<br>
 New `Resident_TxtRes.uasset` and `Resident_TxtRes.uexp` will be generated in `./new_uexp/`.<br>
 
