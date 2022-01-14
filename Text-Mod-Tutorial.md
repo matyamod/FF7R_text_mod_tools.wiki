@@ -45,8 +45,8 @@ New `Resident_TxtRes.uasset` and `Resident_TxtRes.uexp` will be generated in `./
 
 ![tutorial4](https://user-images.githubusercontent.com/69258547/148520134-059518eb-dac5-460b-be9a-ae6a64ba8d34.png)
 
-* If you got `FileNotFoundError`, you should check the file name and path. `Resident_TxtRes.json` should be in `./json`, and `Resident_TxtRes.uasset` should be in the same directory as `Resident_TxtRes.uexp`.
-* If you got `file extension error`, you may dropped `.json` or `.uasset`. (You should drop `.uexp`.)
+* If you get `FileNotFoundError`, you should check the file name and path. `Resident_TxtRes.json` should be in `./json`, and `Resident_TxtRes.uasset` should be in the same directory as `Resident_TxtRes.uexp`.
+* If you get `File extension error`, you may have dropped `.json` or `.uasset`. (You should drop `.uexp`.)
 <br>
 
 You can also use GUI to import text data from `.json`.<br>
