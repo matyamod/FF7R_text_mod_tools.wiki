@@ -9,7 +9,7 @@ You will need the following tools
 - Packing tool (e.g. [UnrealPak](https://discord.com/channels/919508629646897234/919508630645137491/923642487019561041))
 - Text editor (Whatever you want to use)
 
-If you can't access the links, you need to join [the OpenFF7R server](https://discord.com/invite/AHqxSa8G) and get the Moral Support Role.
+If you can't access the links, you need to join [OpenFF7R](http://openff7r.com/) and get the Moral Support Role.
 
 
 ## 1. Unpack Resources
