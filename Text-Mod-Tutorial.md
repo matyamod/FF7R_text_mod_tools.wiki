@@ -68,7 +68,7 @@ If you want to use the tool with GUI, refer to [the GUI manual](https://github.c
 Make a mod folder (like `mymod/End/Content/GameContents/Text/(your display language)/`) and put the new asset into the mod folder.<br>
 Then pack it with a packing tool.<br>
 <br>
-\* Actually, you don't need to duplicate the file tree of the resources (`End/Content/...`) if you set the configurations of UnrealPak correctly, but I won't explain that here.
+\* Actually, you don't need to duplicate the file tree of the resources (`End/Content/...`) if you set the configuration of UnrealPak correctly, but I won't explain that here.
 <br>
 ## 6. Done!
 Put the new mod file ( `.pak` ) into the Paks folder and run the game!
