@@ -10,4 +10,3 @@
 * Others
   * [[Dialog Test Data?]]
   * [[Non Subbed Lines]]
-  * [[Can't I Change the Font?]]
