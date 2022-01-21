@@ -29,6 +29,7 @@ Drug and Drop `Resident_TxtRes.uexp` onto `uexp_to_json.bat`.<br>
 ![tutorial2](https://user-images.githubusercontent.com/69258547/148520054-6b4e31db-7d72-4e8e-87ae-7f5a9fdf1b65.png)<br>
 
 <br>
+
 You can also use GUI to export text data as `.json`.<br>
 
 ![gui_export](https://user-images.githubusercontent.com/69258547/148523887-4649f924-a467-4f55-bbdf-f36717eb99b0.png)<br>
@@ -55,7 +56,8 @@ New `Resident_TxtRes.uasset` and `Resident_TxtRes.uexp` will be generated in `./
 \* If you get `FileNotFoundError`, you should check the file name and path. `Resident_TxtRes.json` should be in `./json`, and `Resident_TxtRes.uasset` should be in the same directory as `Resident_TxtRes.uexp`.<br>
 \* If you get `File extension error`, you may have dropped `.json` or `.uasset`. (You should drop `.uexp`.)
 <br>
-
+<br>
+<br>
 You can also use GUI to import text data from `.json`.<br>
 
 ![gui_import](https://user-images.githubusercontent.com/69258547/148524738-558790fe-c3af-43c0-b9d2-5750ae1861cb.png)<br>
@@ -64,12 +66,17 @@ If you want to use the tool with GUI, refer to [the GUI manual](https://github.c
 <br>
 <br>
 
-## 5. Pack a New Asset
-Make a mod folder (like `mymod/End/Content/GameContents/Text/(your display language)/`) and put the new asset into the mod folder.<br>
-Then pack it with a packing tool.<br>
+## 5. Make a Mod Folder
+Run `make_mod_folder.bat`.<br>
+`mod_name_here/End/Content/GameContents/Text/US/` will be generated.<br>
+If your display language is not English, rename the `US` folder.<br>
 <br>
-\* Actually, you don't need to duplicate the file tree of the resources (`End/Content/...`) if you set the configuration of UnrealPak correctly, but I won't explain that here.
+
+## 6. Pack a New Asset
+Put the new asset into the mod folder and pack it with a packing tool.<br>
+A new mod file (`.pak`) will be generated.<br>
 <br>
-## 6. Done!
-Put the new mod file ( `.pak` ) into the Paks folder and run the game!
+
+## 7. Done!
+Put the `.pak` into the Paks folder and run the game!
 ![tutorial6](https://user-images.githubusercontent.com/69258547/147870697-cbadcca3-afcb-4803-93d5-348ec601362a.png)
