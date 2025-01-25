@@ -7,6 +7,3 @@
   * [[File List]]
   * [[Text Decoration]]
   * [[.uexp Format for Text Data]]
-* Others
-  * [[Dialog Test Data?]]
-  * [[Non Subbed Lines]]
