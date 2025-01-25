@@ -16,7 +16,3 @@ I found the following tags are used.<br>
 | `<object=*>` | ? |
 | `<prop></prop>` | ? |
 | `<space=*>` | ? |
-
-e.g. `<button=cancel> <color=yellow>yellow</color> <gt> <i>italic</i> <icon=disc>.`<br>
-<img src="https://user-images.githubusercontent.com/69258547/147865101-bea6fea9-cafa-40e8-a128-558eaebd4778.jpg"
-width="400"/>
