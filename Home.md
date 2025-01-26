@@ -12,6 +12,3 @@ I'll post the tips on text modding here.
 - [Text Decoration](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/Text-Decoration): The list of the tags for text decoration.
 - [.uexp Format for Text Data](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/.uexp-Format-for-Text-Data): My analysis of .uexp format for the text data.
 
-### Others
-- [Dialog Test Data?](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/Dialog-Test-Data%3F): Some wierd dialog data I found.
-- [Non Subbed Lines](https://github.com/matyalatte/FF7R_text_mod_tools/wiki/Non-Subbed-Lines): The list of the lines are not subbed.
